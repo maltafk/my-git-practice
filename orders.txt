@@ -1,4 +1,4 @@
 order 1041: 2 items
 order 1042: 3 items
-status: pending
+status: awaiting payment
 order 1043: 1 item
